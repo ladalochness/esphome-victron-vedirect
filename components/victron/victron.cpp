@@ -681,6 +681,8 @@ static const char *device_type_text(int value) {
       return "SmartShunt 1000A/50mV";
     case 0xA38B:
       return "SmartShunt 2000A/50mV";
+	case 0xC039:
+	  return "SmartShunt IP65 300A";
     case 0xA442:
       return "Multi RS Solar 48V 6000VA 230V";
     // Additional PIDs mentioned in VE.Direct-HEX-Protocol specifications
